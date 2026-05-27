@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rank Exploit</title>
+    <style>
+        /* Общие стили для красивого темного фона */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(circle, #1a1a2e 0%, #0f0f1a 100%);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            overflow: hidden;
+        }
+
+        /* Стиль заголовка */
+        h1 {
+            font-size: 3.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 40px;
+            background: linear-gradient(45deg, #ff007f, #7f00ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 30px rgba(255, 0, 127, 0.3);
+            animation: pulse 2s infinite alternate;
+        }
+
+        /* Анимация свечения заголовка */
+        @keyframes pulse {
+            from { transform: scale(1); }
+            to { transform: scale(1.03); }
+        }
+
+        /* Красивая неоновая кнопка */
+        .download-btn {
+            position: relative;
+            padding: 15px 45px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #fff;
+            background: linear-gradient(45deg, #7f00ff, #ff007f);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(127, 0, 255, 0.5);
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        /* Эффекты при наведении */
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 35px rgba(255, 0, 127, 0.8);
+        }
+
+        /* Эффект при нажатии */
+        .download-btn:active {
+            transform: translateY(1px);
+            box-shadow: 0 0 15px rgba(127, 0, 255, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Rank Exploit</h1>
+
+    <button class="download-btn" id="downloadBtn">Download</button>
+
+    <script>
+        // Обработчик клика на кнопку
+        document.getElementById('downloadBtn').addEventListener('click', function() {
+            // !!! ВСТАВЬТЕ СВОЮ ССЫЛКУ НА WORKUPLOAD МЕЖДУ КАВЫЧКАМИ !!!
+            const workuploadUrl = 'https://workupload.com/file/ВАШ_ИДЕНТИФИКАТОР_ФАЙЛА'; 
+            
+            // Открывает ссылку в новой вкладке, чтобы пользователь мог скачать файл
+            window.open(workuploadUrl, '_blank');
+        });
+    </script>
+
+</body>
+</html>
